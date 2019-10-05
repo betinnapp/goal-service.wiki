@@ -2,6 +2,7 @@ Welcome to the goal-service wiki!
 
 
 GET /goal/types
+
 No auth needed 
 
 ```JSON
